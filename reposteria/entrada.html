@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Artesano | Artículos del Blog</title>
+    <meta name="description" content="Lee nuestros artículos completos sobre masa madre, recetas de pastelillos de colores y beneficios de la repostería artesanal">
+
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar-texto">El <span class="logo__bold">Artesano</span></h1>
+                </a>
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="header__texto">
+            <h2 class="no-margin">Blog de repostería con consejos y cursos</h2>
+            <p class="no-margin">Aprende de los expertos con las mejores recetas de pastelillos y técnicas artesanales</p>
+        </div>
+    </header>
+
+    <main class="contenedor blog-lectura">
+        <!-- Navegación rápida entre las 3 entradas -->
+        <nav class="indice-blog" aria-label="Artículos del blog">
+            <a href="#masa-madre" class="indice-blog__enlace">1. Tipos de masa madre</a>
+            <a href="#recetas-colores" class="indice-blog__enlace">2. Pastelillos de colores</a>
+            <a href="#beneficios" class="indice-blog__enlace">3. Repostería artesanal</a>
+        </nav>
+
+        <!-- Artículo 1 -->
+        <article id="masa-madre" class="articulo-blog">
+            <header class="articulo-blog__header">
+                <span class="entrada__categoria">Fermentación</span>
+                <h3 class="articulo-blog__titulo">Tipos de masa madre para repostería</h3>
+                <div class="articulo-blog__meta">
+                    <span>Por <strong>El Artesano</strong></span>
+                    <span>·</span>
+                    <time datetime="2026-12-10">10 de diciembre de 2026</time>
+                    <span>·</span>
+                    <span>4 min de lectura</span>
+                </div>
+            </header>
+
+            <div class="entrada__imagen articulo-blog__imagen">
+                <picture>
+                    <source srcset="img/blog1.webp" type="image/webp">
+                    <img loading="lazy" src="img/blog1.jpg" alt="Tipos de masa madre para repostería artesanal">
+                </picture>
+            </div>
+
+            <div class="articulo-blog__cuerpo">
+                <p>La masa madre es un fermento natural compuesto únicamente por harina y agua que transforma el aroma, la textura y la conservación de tus horneados. A diferencia de la levadura comercial, su fermentación lenta desarrolla matices suaves ideales para brioches, panettones y bollos dulces.</p>
+
+                <h4>Principales tipos según su hidratación</h4>
+                <ul class="articulo-blog__lista">
+                    <li><strong>Masa madre líquida (100 % hidratación):</strong> partes iguales de harina y agua; fácil de refrescar y con una acidez equilibrada para masas suaves.</li>
+                    <li><strong>Masa madre sólida o <em>lievito madre</em> (50 % hidratación):</strong> más firme y dulce, muy valorada en repostería fina por su gran fuerza de levado con mínima acidez.</li>
+                    <li><strong>Masa madre integral o de centeno:</strong> fermenta más rápido gracias a sus minerales y aporta notas tostadas que combinan bien con cacao y frutos secos.</li>
+                </ul>
+
+                <blockquote class="articulo-blog__tip">
+                    <strong>Consejo del artesano:</strong> antes de usar tu masa madre en una receta dulce, haz dos refrescos seguidos con harina de fuerza a temperatura templada para reducir la acidez y potenciar el volumen.
+                </blockquote>
+            </div>
+        </article>
+
+        <!-- Artículo 2 -->
+        <article id="recetas-colores" class="articulo-blog">
+            <header class="articulo-blog__header">
+                <span class="entrada__categoria">Recetas</span>
+                <h3 class="articulo-blog__titulo">3 deliciosas recetas de pastelillos de colores</h3>
+                <div class="articulo-blog__meta">
+                    <span>Por <strong>El Artesano</strong></span>
+                    <span>·</span>
+                    <time datetime="2026-12-15">15 de diciembre de 2026</time>
+                    <span>·</span>
+                    <span>5 min de lectura</span>
+                </div>
+            </header>
+
+            <div class="entrada__imagen articulo-blog__imagen">
+                <picture>
+                    <source srcset="img/blog2.webp" type="image/webp">
+                    <img loading="lazy" src="img/blog2.jpg" alt="Pastelillos y macarons artesanales de colores">
+                </picture>
+            </div>
+
+            <div class="articulo-blog__cuerpo">
+                <p>Lograr pastelillos vibrantes sin sabores artificiales depende de elegir ingredientes con buen pigmento natural y respetar la temperatura del horno para que no se doren en exceso.</p>
+
+                <h4>Tres ideas para empezar en tu cocina</h4>
+                <ul class="articulo-blog__lista">
+                    <li><strong>Macarons de frambuesa:</strong> merengue teñido suavemente con pulpa liofilizada o colorante en gel, relleno con ganache de chocolate blanco y centro de mermelada casera de frutos rojos.</li>
+                    <li><strong>Tartaletas de crema de matcha:</strong> base de masa quebrada crujiente con crema pastelera infusionada en té verde matcha y decorada con bayas frescas.</li>
+                    <li><strong>Bizcochitos de remolacha y cacao:</strong> un rojo terciopelo natural con miga muy húmeda y un toque de glaseado ligero de queso crema.</li>
+                </ul>
+
+                <blockquote class="articulo-blog__tip">
+                    <strong>Consejo del artesano:</strong> evita los colorantes líquidos en masas delicadas como los macarons porque alteran la humedad del merengue; usa siempre formato en gel o en polvo.
+                </blockquote>
+            </div>
+        </article>
+
+        <!-- Artículo 3 -->
+        <article id="beneficios" class="articulo-blog">
+            <header class="articulo-blog__header">
+                <span class="entrada__categoria">Consejos</span>
+                <h3 class="articulo-blog__titulo">Beneficios de la repostería artesanal</h3>
+                <div class="articulo-blog__meta">
+                    <span>Por <strong>El Artesano</strong></span>
+                    <span>·</span>
+                    <time datetime="2026-12-18">18 de diciembre de 2026</time>
+                    <span>·</span>
+                    <span>3 min de lectura</span>
+                </div>
+            </header>
+
+            <div class="entrada__imagen articulo-blog__imagen">
+                <picture>
+                    <source srcset="img/blog3.webp" type="image/webp">
+                    <img loading="lazy" src="img/blog3.jpg" alt="Ingredientes frescos para repostería artesanal">
+                </picture>
+            </div>
+
+            <div class="articulo-blog__cuerpo">
+                <p>Hornear en casa o elegir un obrador artesanal marca una diferencia inmediata en sabor y calidad. Cuando conoces cada ingrediente que entra en el bol, obtienes dulces más honestos y equilibrados.</p>
+
+                <h4>Por qué elegir lo hecho a mano</h4>
+                <ul class="articulo-blog__lista">
+                    <li><strong>Ingredientes reales:</strong> mantequilla, huevos frescos, fruta de temporada y chocolate de verdad en lugar de aceites refinados y saborizantes sintéticos.</li>
+                    <li><strong>Control del dulzor:</strong> puedes reducir el azúcar o adaptar harinas para destacar el aroma real de la vainilla, el cacao o la fruta.</li>
+                    <li><strong>Frescura y textura:</strong> un bocado recién horneado no necesita conservantes para ofrecer una corteza crujiente y un interior tierno.</li>
+                </ul>
+
+                <blockquote class="articulo-blog__tip">
+                    <strong>Consejo del artesano:</strong> pesa siempre tus ingredientes en gramos con balanza digital; la precisión es el primer paso para que tus recetas salgan igual de bien cada vez.
+                </blockquote>
+            </div>
+        </article>
+
+        <div class="articulo-blog__acciones">
+            <a href="index.html" class="boton boton--secundario">Volver al inicio</a>
+            <a href="cursos.html" class="boton boton--primario">Ver nuestros cursos</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <p class="logo__nombre no-margin centrar-texto">El <span class="logo__bold">Artesano</span></p>
+                </a>
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/modernizr.js"></script>
+</body>
+</html>
